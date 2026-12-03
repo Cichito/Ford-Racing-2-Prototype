@@ -1,0 +1,186 @@
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// data\ascii\gate\OVAL2.dat SCRIPT
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.981076
+    :SUBTYPE CHECKPOINT
+    :OFFSET -0.500000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.954981
+    :SUBTYPE CHECKPOINT
+    :OFFSET -5.000000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.916994
+    :SUBTYPE CHECKPOINT
+    :OFFSET 0.000000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.864067
+    :SUBTYPE CHECKPOINT
+    :OFFSET -4.500000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.801477
+    :SUBTYPE CHECKPOINT
+    :OFFSET 3.500000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.745886
+    :SUBTYPE CHECKPOINT
+    :OFFSET -5.000000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.693882
+    :SUBTYPE CHECKPOINT
+    :OFFSET 0.000000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.637883
+    :SUBTYPE CHECKPOINT
+    :OFFSET -2.000000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.593874
+    :SUBTYPE CHECKPOINT
+    :OFFSET -3.500000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.548874
+    :SUBTYPE CHECKPOINT
+    :OFFSET 3.000000
+    :RADIUS 2.500000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.461298
+    :SUBTYPE CHECKPOINT
+    :OFFSET 0.000000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.407204
+    :SUBTYPE CHECKPOINT
+    :OFFSET 4.000000
+    :RADIUS 2.500000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.350204
+    :SUBTYPE CHECKPOINT
+    :OFFSET 0.000000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.315009
+    :SUBTYPE CHECKPOINT
+    :OFFSET -2.500000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.285111
+    :SUBTYPE CHECKPOINT
+    :OFFSET -2.000000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.261116
+    :SUBTYPE CHECKPOINT
+    :OFFSET -2.000000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.228117
+    :SUBTYPE CHECKPOINT
+    :OFFSET -1.000000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.184118
+    :SUBTYPE CHECKPOINT
+    :OFFSET 2.500000
+    :RADIUS 3.000000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.138119
+    :SUBTYPE CHECKPOINT
+    :OFFSET 4.500000
+    :RADIUS 2.500000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.103119
+    :SUBTYPE CHECKPOINT
+    :OFFSET 0.000000
+    :RADIUS 2.500000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.078119
+    :SUBTYPE CHECKPOINT
+    :OFFSET 0.000000
+    :RADIUS 2.500000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.055010
+    :SUBTYPE CHECKPOINT
+    :OFFSET 0.000000
+    :RADIUS 2.500000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.032110
+    :SUBTYPE CHECKPOINT
+    :OFFSET 0.000000
+    :RADIUS 2.500000
+
+:TRIGGER
+    :TYPE ENTITY_TYPE_ACTION
+    :INTERPOLANT 0.013003
+    :SUBTYPE CHECKPOINT
+    :OFFSET 0.000000
+    :RADIUS 2.500000
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+:END_SUB_SCRIPT
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////

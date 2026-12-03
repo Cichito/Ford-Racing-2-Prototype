@@ -1,0 +1,104 @@
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:DIFFICULTY_LEVEL       EASY
+        //
+        // AI car variation off the racing line in general racing (total)
+        //
+        :DIFFICULTY_LINE_VARIATION 3.0
+        //
+        // Desired Clearance when overtaking
+        //
+        :DIFFICULTY_OVERTAKE_CLEARANCE 2.0
+        //
+        // Start Powers are the basic power the car has (ahead & behind player respectively)
+        //
+        :CATCHUP_ADDITIONAL_START_POWER 0.6
+        //
+        :CATCHUP_SUBTRACTIVE_START_POWER 0.6
+        //
+        // Power catchup when car is behind
+        //
+        :CATCHUP_ADDITIONAL_POWER 0.2
+        //
+        // power catchup (subtracted) when car is ahead
+        //
+        :CATCHUP_SUBTRACTIVE_POWER 0.2
+        //
+        // ranges over which catchup powers reach their maximum
+        //
+        :CATCHUP_RANGE_AHEAD 20.0
+        //
+        :CATCHUP_RANGE_BEHIND 20.0
+        //
+        // from START_FADEOUT to STOP_FADEOUT distance ahead, the car will return to normal power
+        //
+        :CATCHUP_START_FADEOUT 2000.0
+        //
+        :CATCHUP_STOP_FADEOUT 3000.0
+        //
+        // Ideal distance over which the pack of AI cars are distributed (with the player in the middle)
+        //
+        :CATCHUP_PACK_SPREAD 50.0
+        //
+        // move the pack backwards / forwards around the player (-1 to 1)
+        //
+        :CATCHUP_PACK_SHIFT 0.2
+        //
+        // number of times in a lap an AI car will try to change its position within the pack
+        //
+        :CATCHUP_PACK_RATE_OF_CHANGE_PER_LAP 3.0
+        
+:DIFFICULTY_LEVEL       MEDIUM
+
+        :DIFFICULTY_LINE_VARIATION 3.0
+        :DIFFICULTY_OVERTAKE_CLEARANCE 2.0
+        
+        :CATCHUP_ADDITIONAL_START_POWER 0.8
+        :CATCHUP_SUBTRACTIVE_START_POWER 0.8
+        
+        :CATCHUP_ADDITIONAL_POWER 0.2
+        :CATCHUP_SUBTRACTIVE_POWER 0.25
+        
+        :CATCHUP_RANGE_AHEAD 20.0
+        :CATCHUP_RANGE_BEHIND 20.0
+        
+        :CATCHUP_START_FADEOUT 1500.0
+        :CATCHUP_STOP_FADEOUT 2500.0
+        
+        :CATCHUP_PACK_SPREAD 50.0
+        :CATCHUP_PACK_SHIFT 0.2
+        :CATCHUP_PACK_RATE_OF_CHANGE_PER_LAP 3.0
+        
+:DIFFICULTY_LEVEL       HARD
+        :DIFFICULTY_LINE_VARIATION 1.0
+        :DIFFICULTY_OVERTAKE_CLEARANCE 2.0
+        
+        :CATCHUP_ADDITIONAL_START_POWER 0.95
+        :CATCHUP_SUBTRACTIVE_START_POWER 0.95
+        
+        :CATCHUP_ADDITIONAL_POWER 0.2
+        :CATCHUP_SUBTRACTIVE_POWER 0.2
+        
+        :CATCHUP_RANGE_AHEAD 10.0
+        :CATCHUP_RANGE_BEHIND 10.0
+        
+        :CATCHUP_START_FADEOUT 1000.0
+        :CATCHUP_STOP_FADEOUT 2000.0
+        
+        :CATCHUP_PACK_SPREAD 50.0
+        :CATCHUP_PACK_SHIFT 0.2
+        
+        :CATCHUP_PACK_RATE_OF_CHANGE_PER_LAP 3.0
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:END
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+                

@@ -1,0 +1,942 @@
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+//CAR_SND_GRP_DFLT_V8_5L_SPORT_CAR1
+//menu_title
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:TYPE CAR_SND_GRP_DFLT_V8_5L_SPORT_CAR1
+
+:CAR_SOUNDBANK_TYPE CAR1_SOUND_FILE
+
+:SOUND_INFO 
+	:TYPE WIND_NOISE
+	:NAME MASTER_SOUND_SAMPLE_WIND 
+	:START_RPM 4000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.750
+
+:SOUND_INFO 
+	:TYPE GEARBOX_WHINE
+	:NAME MASTER_SOUND_SAMPLE_GEARBOX_WHINE1 
+	:START_RPM 4000
+	:RPM_TO_HZ 0.650
+	:SOUND_SAMPLE_MAX_VOLUME 0.400
+
+:SOUND_INFO 
+	:TYPE ENGINE_TICKOVER
+	:NAME MASTER_SOUND_SAMPLE_CAR1_TICKOVER 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.000
+		0.000
+		0.100
+		0.250
+	:START_RPM 2301
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.815
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR1_LOW_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.100
+		0.250
+		0.505
+		0.675
+	:START_RPM 4602
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.765
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR1_LOW_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.100
+		0.250
+		0.505
+		0.675
+	:START_RPM 4602
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.900
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR1_HIGH_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.505
+		0.675
+		1.000
+		1.000
+	:START_RPM 9205
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.845
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR1_HIGH_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.505
+		0.675
+		1.000
+		1.000
+	:START_RPM 9205
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_IN
+		0.415
+		0.735
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_OUT
+		0.000
+		0.000
+		0.415
+		0.735
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_IN
+		0.395
+		0.750
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_OUT
+		0.000
+		0.000
+		0.395
+		0.750
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+//CAR_SND_GRP_DFLT_V8_57L_TWIN_CAR2
+//menu_title
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:TYPE CAR_SND_GRP_DFLT_V8_57L_TWIN_CAR2
+
+:CAR_SOUNDBANK_TYPE CAR2_SOUND_FILE
+
+:SOUND_INFO 
+	:TYPE WIND_NOISE
+	:NAME MASTER_SOUND_SAMPLE_WIND 
+	:START_RPM 4000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.710
+
+:SOUND_INFO 
+	:TYPE GEARBOX_WHINE
+	:NAME MASTER_SOUND_SAMPLE_GEARBOX_WHINE1 
+	:START_RPM 4000
+	:RPM_TO_HZ 0.650
+	:SOUND_SAMPLE_MAX_VOLUME 0.400
+
+:SOUND_INFO 
+	:TYPE ENGINE_TICKOVER
+	:NAME MASTER_SOUND_SAMPLE_CAR2_TICKOVER 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.000
+		0.000
+		0.215
+		0.380
+	:START_RPM 2099
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.560
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR2_LOW_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.215
+		0.380
+		0.700
+		0.915
+	:START_RPM 4198
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.700
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR2_LOW_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.215
+		0.380
+		0.700
+		0.915
+	:START_RPM 4198
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.900
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR2_HIGH_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.700
+		0.915
+		1.000
+		1.000
+	:START_RPM 4198
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.820
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR2_HIGH_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.700
+		0.915
+		1.000
+		1.000
+	:START_RPM 4198
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_IN
+		0.480
+		0.880
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_OUT
+		0.000
+		0.000
+		0.480
+		0.880
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_IN
+		0.535
+		0.900
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_OUT
+		0.000
+		0.000
+		0.535
+		0.900
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+//CAR_SND_GRP_DFLT_V8_57L_OPEN_CAR3
+//menu_title
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:TYPE CAR_SND_GRP_DFLT_V8_57L_OPEN_CAR3
+
+:CAR_SOUNDBANK_TYPE CAR3_SOUND_FILE
+
+:SOUND_INFO 
+	:TYPE WIND_NOISE
+	:NAME MASTER_SOUND_SAMPLE_WIND 
+	:START_RPM 4000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:SOUND_INFO 
+	:TYPE GEARBOX_WHINE
+	:NAME MASTER_SOUND_SAMPLE_GEARBOX_WHINE1 
+	:START_RPM 4000
+	:RPM_TO_HZ 0.650
+	:SOUND_SAMPLE_MAX_VOLUME 0.400
+
+:SOUND_INFO 
+	:TYPE ENGINE_TICKOVER
+	:NAME MASTER_SOUND_SAMPLE_CAR3_TICKOVER 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.000
+		0.000
+		0.100
+		0.250
+	:START_RPM 2000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.785
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR3_LOW_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.100
+		0.250
+		0.400
+		0.450
+	:START_RPM 4000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.700
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR3_LOW_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.100
+		0.250
+		0.400
+		0.450
+	:START_RPM 4000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.900
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR3_HIGH_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.400
+		0.450
+		1.000
+		1.000
+	:START_RPM 8000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.805
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR3_HIGH_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.400
+		0.450
+		1.000
+		1.000
+	:START_RPM 4000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_IN
+		0.360
+		0.900
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_OUT
+		0.000
+		0.000
+		0.360
+		0.900
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_IN
+		0.315
+		0.900
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_OUT
+		0.000
+		0.000
+		0.315
+		0.900
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+//CAR_SND_GRP_DFLT_1971_V8_CAR4
+//menu_title
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:TYPE CAR_SND_GRP_DFLT_1971_V8_CAR4
+
+:CAR_SOUNDBANK_TYPE CAR4_SOUND_FILE
+
+:SOUND_INFO 
+	:TYPE WIND_NOISE
+	:NAME MASTER_SOUND_SAMPLE_WIND 
+	:START_RPM 4000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.760
+
+:SOUND_INFO 
+	:TYPE GEARBOX_WHINE
+	:NAME MASTER_SOUND_SAMPLE_GEARBOX_WHINE1 
+	:START_RPM 4000
+	:RPM_TO_HZ 0.650
+	:SOUND_SAMPLE_MAX_VOLUME 0.500
+
+:SOUND_INFO 
+	:TYPE ENGINE_TICKOVER
+	:NAME MASTER_SOUND_SAMPLE_CAR4_TICKOVER 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.000
+		0.000
+		0.175
+		0.380
+	:START_RPM 2201
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.650
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR4_LOW_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.175
+		0.380
+		0.590
+		0.840
+	:START_RPM 4402
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.700
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR4_LOW_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.175
+		0.380
+		0.590
+		0.840
+	:START_RPM 4402
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.870
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR4_HIGH_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.590
+		0.840
+		1.000
+		1.000
+	:START_RPM 8804
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.750
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR4_HIGH_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.590
+		0.840
+		1.000
+		1.000
+	:START_RPM 8804
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_IN
+		0.250
+		0.785
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_OUT
+		0.000
+		0.000
+		0.250
+		0.785
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_IN
+		0.355
+		0.900
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_OUT
+		0.000
+		0.000
+		0.355
+		0.900
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+//CAR_SND_GRP_DFLT_SHELBY_V8_CAR5
+//menu_title
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:TYPE CAR_SND_GRP_DFLT_SHELBY_V8_CAR5
+
+:CAR_SOUNDBANK_TYPE CAR5_SOUND_FILE
+
+:SOUND_INFO 
+	:TYPE WIND_NOISE
+	:NAME MASTER_SOUND_SAMPLE_WIND 
+	:START_RPM 4000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:SOUND_INFO 
+	:TYPE GEARBOX_WHINE
+	:NAME MASTER_SOUND_SAMPLE_GEARBOX_WHINE1 
+	:START_RPM 4000
+	:RPM_TO_HZ 0.650
+	:SOUND_SAMPLE_MAX_VOLUME 0.250
+
+:SOUND_INFO 
+	:TYPE ENGINE_TICKOVER
+	:NAME MASTER_SOUND_SAMPLE_CAR5_TICKOVER 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.000
+		0.000
+		0.115
+		0.180
+	:START_RPM 1800
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.605
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR5_LOW_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.115
+		0.180
+		0.505
+		0.670
+	:START_RPM 3600
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.700
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR5_LOW_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.115
+		0.180
+		0.505
+		0.670
+	:START_RPM 3600
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.900
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR5_HIGH_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.505
+		0.670
+		1.000
+		1.000
+	:START_RPM 7200
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.815
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR5_HIGH_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.505
+		0.670
+		1.000
+		1.000
+	:START_RPM 7200
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_IN
+		0.480
+		0.900
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_OUT
+		0.000
+		0.000
+		0.480
+		0.900
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_IN
+		0.480
+		0.825
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_OUT
+		0.000
+		0.000
+		0.480
+		0.825
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+//CAR_SND_GRP_DFLT_1968_V8_CAR6
+//menu_title
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:TYPE CAR_SND_GRP_DFLT_1968_V8_CAR6
+
+:CAR_SOUNDBANK_TYPE CAR6_SOUND_FILE
+
+:SOUND_INFO 
+	:TYPE WIND_NOISE
+	:NAME MASTER_SOUND_SAMPLE_WIND 
+	:START_RPM 4000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:SOUND_INFO 
+	:TYPE GEARBOX_WHINE
+	:NAME MASTER_SOUND_SAMPLE_GEARBOX_WHINE1 
+	:START_RPM 4000
+	:RPM_TO_HZ 0.650
+	:SOUND_SAMPLE_MAX_VOLUME 0.400
+
+:SOUND_INFO 
+	:TYPE ENGINE_TICKOVER
+	:NAME MASTER_SOUND_SAMPLE_CAR6_TICKOVER 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.000
+		0.000
+		0.224
+		0.334
+	:START_RPM 1899
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.685
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR6_LOW_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.224
+		0.334
+		0.675
+		0.890
+	:START_RPM 3799
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.805
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR6_LOW_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.224
+		0.334
+		0.675
+		0.890
+	:START_RPM 3799
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.970
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR6_HIGH_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.675
+		0.890
+		1.000
+		1.000
+	:START_RPM 7598
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.865
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR6_HIGH_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.675
+		0.890
+		1.000
+		1.000
+	:START_RPM 7598
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_IN
+		0.370
+		0.650
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_OUT
+		0.000
+		0.000
+		0.370
+		0.650
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_IN
+		0.290
+		0.690
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_OUT
+		0.000
+		0.000
+		0.290
+		0.690
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+//CAR_SND_GRP_DFLT_3L_TURBO_CAR7
+//menu_title
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:TYPE CAR_SND_GRP_DFLT_3L_TURBO_CAR7
+
+:CAR_SOUNDBANK_TYPE CAR7_SOUND_FILE
+
+:SOUND_INFO 
+	:TYPE WIND_NOISE
+	:NAME MASTER_SOUND_SAMPLE_WIND 
+	:START_RPM 4000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:SOUND_INFO 
+	:TYPE TURBO
+	:NAME MASTER_SOUND_SAMPLE_TURBO1 
+	:START_RPM 4000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:SOUND_INFO 
+	:TYPE GEARBOX_WHINE
+	:NAME MASTER_SOUND_SAMPLE_GEARBOX_WHINE1 
+	:START_RPM 4000
+	:RPM_TO_HZ 0.650
+	:SOUND_SAMPLE_MAX_VOLUME 0.400
+
+:SOUND_INFO 
+	:TYPE ENGINE_TICKOVER
+	:NAME MASTER_SOUND_SAMPLE_CAR7_TICKOVER 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.000
+		0.000
+		0.149
+		0.394
+	:START_RPM 2150
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.640
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR7_LOW_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.149
+		0.394
+		0.510
+		0.805
+	:START_RPM 4301
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.650
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR7_LOW_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.149
+		0.394
+		0.510
+		0.805
+	:START_RPM 4301
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.940
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR7_HIGH_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.510
+		0.805
+		1.000
+		1.000
+	:START_RPM 8603
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.740
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR7_HIGH_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.510
+		0.805
+		1.000
+		1.000
+	:START_RPM 8603
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_IN
+		0.000
+		1.000
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_OUT
+		0.000
+		0.000
+		0.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_IN
+		0.160
+		0.845
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_OUT
+		0.000
+		0.000
+		0.160
+		0.845
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+//CAR_SND_GRP_DFLT_2L_2CAM_CAR8
+//menu_title
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:TYPE CAR_SND_GRP_DFLT_2L_2CAM_CAR8
+
+:CAR_SOUNDBANK_TYPE CAR8_SOUND_FILE
+
+:SOUND_INFO 
+	:TYPE WIND_NOISE
+	:NAME MASTER_SOUND_SAMPLE_WIND 
+	:START_RPM 4000
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:SOUND_INFO 
+	:TYPE GEARBOX_WHINE
+	:NAME MASTER_SOUND_SAMPLE_GEARBOX_WHINE1 
+	:START_RPM 4000
+	:RPM_TO_HZ 0.650
+	:SOUND_SAMPLE_MAX_VOLUME 0.400
+
+:SOUND_INFO 
+	:TYPE ENGINE_TICKOVER
+	:NAME MASTER_SOUND_SAMPLE_CAR8_TICKOVER 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.000
+		0.000
+		0.130
+		0.300
+	:START_RPM 2301
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.730
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR8_LOW_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.130
+		0.300
+		0.530
+		0.650
+	:START_RPM 9205
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.765
+
+:SOUND_INFO 
+	:TYPE ENGINE_LOW_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR8_LOW_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.130
+		0.300
+		0.530
+		0.650
+	:START_RPM 4602
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.850
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_UNLOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR8_HIGH_UNLOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.530
+		0.650
+		1.000
+		1.000
+	:START_RPM 9605
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 0.800
+
+:SOUND_INFO 
+	:TYPE ENGINE_HIGH_LOADED
+	:NAME MASTER_SOUND_SAMPLE_CAR8_HIGH_LOADED 
+	:SOUND_SAMPLE_EDIT_POINTS 
+		0.530
+		0.650
+		1.000
+		1.000
+	:START_RPM 9205
+	:RPM_TO_HZ 1.000
+	:SOUND_SAMPLE_MAX_VOLUME 1.000
+
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_IN
+		0.400
+		0.600
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE HIGH_LOAD_OUT
+		0.000
+		0.000
+		0.400
+		0.600
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_IN
+		0.340
+		0.600
+		1.000
+		1.000
+:CROSSFADE_INFO 
+	:TYPE LOW_LOAD_OUT
+		0.000
+		0.000
+		0.340
+		0.600
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+//POWERSTROKE
+//menu_title
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:TYPE POWERSTROKE
+:INHERIT_TYPE CAR_SND_GRP_DFLT_V8_5L_SPORT_CAR1
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:END 
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////

@@ -1,0 +1,173 @@
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// data\ascii\obstacle\OVAL3.dat SCRIPT
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.289303
+    :OFFSET -1.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.244008
+    :OFFSET -1.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.539011
+    :OFFSET 0.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.539011
+    :OFFSET 0.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.671027
+    :OFFSET 0.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.900000
+    :OFFSET -1.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.612062
+    :OFFSET -1.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.572062
+    :OFFSET 0.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.507053
+    :OFFSET 0.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.477054
+    :OFFSET 0.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.448054
+    :OFFSET 0.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.420054
+    :OFFSET 0.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.222018
+    :OFFSET -1.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.198019
+    :OFFSET -1.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.177019
+    :OFFSET -1.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.153019
+    :OFFSET -1.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.131019
+    :OFFSET -0.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.090020
+    :OFFSET -3.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.040010
+    :OFFSET -1.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.017010
+    :OFFSET 0.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.643999
+    :OFFSET 1.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.713008
+    :OFFSET -0.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.751301
+    :OFFSET -0.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.786007
+    :OFFSET -0.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.810016
+    :OFFSET -0.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.842015
+    :OFFSET -0.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.872015
+    :OFFSET -2.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.970819
+    :OFFSET 0.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.369023
+    :OFFSET -0.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.931015
+    :OFFSET -2.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.337975
+    :OFFSET 0.000000
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+:END_SUB_SCRIPT
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////

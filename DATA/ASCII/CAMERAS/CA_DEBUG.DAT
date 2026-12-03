@@ -1,0 +1,1152 @@
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// CA_DEBUG.DAT ////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// DEBUG CAMERAS ///////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Intro 1 
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA																40001 30002
+																							"c_intro_1"
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_PERMISSION													CAMERA_PERMISSION_TYPE_DISTANCE_CHANGE	0
+:CAMERA_SYSTEM_CAMERA_PERMISSION													CAMERA_PERMISSION_TYPE_EVENT_CHANGE		1
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS
+																							CAMERA_MODE_TYPE_XYZ,
+																							CAMERA_DELTA_UPDATE_TYPE_TIME	2.0f,
+
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                          	                                                                                                      
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_TIME 3.0f,
+																							20.0f, 20.0f 60.0f
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_intro_1"
+																							"ALL_TRACKS"
+																							40001 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+                                                                                                                                                        
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION
+																							MOUNTING_MODE_TYPE_XYZ,
+																							MOUNTING_DELTA_UPDATE_TYPE_TIME 3.0f,
+                                                                                                
+																							MOUNTING_SPACE_TYPE_WORLD_NO_ELEVATION,
+																							MOUNTING_SPACE_TYPE_WORLD_NO_ELEVATION,
+																							MOUNTING_SPACE_TYPE_WORLD_NO_ELEVATION,
+                                                                                                                                                
+																							0.0f, 14.0f, 5.0f,
+																							0.0f, 14.0f, 10.0f,
+																							0.0f, 20.0f, 10.0f
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Intro 2
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40002 30002
+																							"c_intro_2"
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME                                  1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_PERMISSION													CAMERA_PERMISSION_TYPE_DISTANCE_CHANGE	0
+:CAMERA_SYSTEM_CAMERA_PERMISSION													CAMERA_PERMISSION_TYPE_EVENT_CHANGE		1
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS
+																							CAMERA_MODE_TYPE_XYZ,
+																							CAMERA_DELTA_UPDATE_TYPE_TIME 2.0f,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_TIME 3.0f,
+																							20.0f, 20.0f 60.0f
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_intro_2"
+																							"ALL_TRACKS"
+																							40002 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT
+                                                                                                      
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+																																		                                                  
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION
+																							MOUNTING_MODE_TYPE_XYZ,
+																							MOUNTING_DELTA_UPDATE_TYPE_TIME 3.0f,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+
+																							3.0f, 3.0f, 5.0f,
+																							3.0f, 4.0f, 10.0f,
+																							3.0f, 4.0f, 10.0f
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Racing Line
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40007 30002
+																							"c_racing_line"
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_PERMISSION													CAMERA_PERMISSION_TYPE_DISTANCE_CHANGE	0
+:CAMERA_SYSTEM_CAMERA_PERMISSION													CAMERA_PERMISSION_TYPE_EVENT_CHANGE		1
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS
+																							CAMERA_MODE_TYPE_XYZ,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																								
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							65.0f 60.0f 60.0f
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_racing_line"
+																							"ALL_TRACKS"
+																							40007 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_POSITION_MECHANICS									MOUNTING_MECHANICS_TYPE_LAG 8.0f
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION
+																							MOUNTING_MODE_TYPE_INTERPOLANT,
+																							MOUNTING_DELTA_UPDATE_TYPE_SUBJECT_SPEED,
+                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0014f, 3.0f, 0.0f,
+																							0.0014f, 3.0f, 0.0f,
+																							0.0014f, 3.0f, 0.0f
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Helli
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40008 30002
+																							"c_plan_lag",
+																							0,
+																							"ALL_TRACKS",
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_PERMISSION													CAMERA_PERMISSION_TYPE_DISTANCE_CHANGE 0
+:CAMERA_SYSTEM_CAMERA_PERMISSION													CAMERA_PERMISSION_TYPE_EVENT_CHANGE		1
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS
+																							CAMERA_MODE_TYPE_XYZ,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 2.0f, 0.0f,
+																							0.0f, 2.0f, 0.0f,
+																							0.0f, 2.0f, 0.0f
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_TIME 10.0f,
+																							65.0f 60.0f 30.0f
+
+:CAMERA_SYSTEM_CAMERA_FOV_MECHANICS												CAMERA_MECHANICS_TYPE_LAG 1.6f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_plan_lag"
+																							"ALL_TRACKS"
+																							40008 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+:CAMERA_SYSTEM_MOUNTING_REINIT_POSITION										1
+
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+
+																							0.0f, 40.0f, 0.0f,
+																							0.0f, 20.0f, 0.0f,
+																							0.0f, 50.0f, 0.0f
+                                                                                                                                                
+:CAMERA_SYSTEM_MOUNTING_POSITION_MECHANICS									MOUNTING_MECHANICS_TYPE_LAG 1.0f
+
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Plan
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40009 30002
+																							"c_plan"
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS                                                      
+																							CAMERA_MODE_TYPE_XYZ,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, 0.1f,
+																							0.0f, 0.0f, 0.0f
+																							0.0f, 0.0f, 0.0f
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_HEADING									1
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							65.0f 60.0f 60.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_plan" 
+																							"ALL_TRACKS"
+																							40009 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+                                                                      
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+																							                                                                           
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_WORLD_NO_ELEVATION,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							
+																							0.0f, 40.0f, 0.0f,
+																							0.0f, 40.0f, 0.0f,
+																							0.0f, 40.0f, 0.0f
+                                                                                                                                                
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Front Side
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40010 30002
+																							"c_front_side" 
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS
+																							CAMERA_MODE_TYPE_XYZ,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, 1.4f,
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							80.0f 80.0f 80.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_front_side"
+																							"ALL_TRACKS"
+																							40010 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+                                                                                                                                                
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							-4.0f, 1.0f, 4.0f,
+																							-4.0f, 1.0f, 4.0f,
+																							-4.0f, 1.0f, 4.0f
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Back Left Wheel
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40011 30002
+																							"c_back_left_wheel" 
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS                                                                                                                                                                                                      
+																							CAMERA_MODE_TYPE_XYZ
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, 10.0f,
+																							0.0f, 0.0f, 10.0f,
+																							0.0f, 0.0f, 10.0f
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_PITCH										1
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_ROLL										1
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							65.0f 60.0f 70.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_back_left_wheel"
+																							"ALL_TRACKS"
+																							40011 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							1.7f, 0.6f, -1.7f,
+																							1.7f, 0.6f, -1.7f,
+																							1.7f, 0.6f, -1.7f
+
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Back Right Wheel
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40018 30002
+																							"c_back_right_wheel" 
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS                                                                                                                                                                                                      
+																							CAMERA_MODE_TYPE_XYZ
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, 10.0f,
+																							0.0f, 0.0f, 10.0f,
+																							0.0f, 0.0f, 10.0f
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_PITCH										1
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_ROLL										1
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							65.0f 60.0f 70.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_back_right_wheel"
+																							"ALL_TRACKS"
+																							40018 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							-1.7f, 0.6f, -1.7f,
+																							-1.7f, 0.6f, -1.7f,
+																							-1.7f, 0.6f, -1.7f
+
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Front Right Wheel
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40019 30002
+																							"c_front_right_wheel" 
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS                                                                                                                                                                                                      
+																							CAMERA_MODE_TYPE_XYZ
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, -10.0f,
+																							0.0f, 0.0f, -10.0f,
+																							0.0f, 0.0f, -10.0f
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_PITCH										1
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_ROLL										1
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							65.0f 60.0f 70.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_front_right_wheel"
+																							"ALL_TRACKS"
+																							40019 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							-1.7f, 0.6f, 1.7f,
+																							-1.7f, 0.6f, 1.7f,
+																							-1.7f, 0.6f, 1.7f
+
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Front Left Wheel
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40020 30002
+																							"c_front_left_wheel" 
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS                                                                                                                                                                                                      
+																							CAMERA_MODE_TYPE_XYZ
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, -10.0f,
+																							0.0f, 0.0f, -10.0f,
+																							0.0f, 0.0f, -10.0f
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_PITCH										1
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_ROLL										1
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							65.0f 60.0f 70.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_front_left_wheel"
+																							"ALL_TRACKS"
+																							40020 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							1.7f, 0.6f, 1.7f,
+																							1.7f, 0.6f, 1.7f,
+																							1.7f, 0.6f, 1.7f
+
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Back Side Right
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40012 30002
+																							"c_back_side_right"
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS                                                                                                                                                                                                      
+																							CAMERA_MODE_TYPE_XYZ
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, 10.0f,
+																							0.0f, 0.0f, 10.0f,
+																							0.0f, 0.0f, 10.0f
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_PITCH										1
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_ROLL										1
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							65.0f 60.0f 70.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_back_side_right"
+																							"ALL_TRACKS"                                                                                                                                            
+																							40012 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							1.7f, 0.4f, -3.6f,
+																							1.7f, 0.4f, -3.6f,
+																							1.7f, 0.4f, -3.6f
+
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Back Side Left
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40017 30002
+																							"c_back_side_left"
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS                                                                                                                                                                                                      
+																							CAMERA_MODE_TYPE_XYZ
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, 10.0f,
+																							0.0f, 0.0f, 10.0f,
+																							0.0f, 0.0f, 10.0f
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_PITCH										1
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_ROLL										1
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							65.0f 60.0f 70.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_back_side_left"
+																							"ALL_TRACKS"
+																							40017 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							-1.7f, 0.4f, -3.6f,
+																							-1.7f, 0.4f, -3.6f,
+																							-1.7f, 0.4f, -3.6f
+
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Front Side Right
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40021 30002
+																							"c_front_side_right"
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS                                                                                                                                                                                                      
+																							CAMERA_MODE_TYPE_XYZ
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, -10.0f,
+																							0.0f, 0.0f, -10.0f,
+																							0.0f, 0.0f, -10.0f
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_PITCH										1
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_ROLL										1
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							65.0f 60.0f 70.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_front_side_right"
+																							"ALL_TRACKS"
+																							40021 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							1.7f, 0.4f, 3.6f,
+																							1.7f, 0.4f, 3.6f,
+																							1.7f, 0.4f, 3.6f
+
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Front Side Left
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40022 30002
+																							"c_front_side_left"
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS                                                                                                                                                                                                      
+																							CAMERA_MODE_TYPE_XYZ
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, -10.0f,
+																							0.0f, 0.0f, -10.0f,
+																							0.0f, 0.0f, -10.0f
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_PITCH										1
+:CAMERA_SYSTEM_CAMERA_APPLY_SUBJECT_ROLL										1
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							65.0f 60.0f 70.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_front_side_left"
+																							"ALL_TRACKS"
+																							40022 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							-1.7f, 0.4f, 3.6f,
+																							-1.7f, 0.4f, 3.6f,
+																							-1.7f, 0.4f, 3.6f
+
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Right Side
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40013 30002
+																							"c_right_side" 
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS
+																							CAMERA_MODE_TYPE_XYZ,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							80.0f 80.0f 80.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_right_side" 
+																							"ALL_TRACKS"
+																							40013 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							6.0f, 1.1f, 0.0f,
+																							6.0f, 1.1f, 0.0f,
+																							6.0f, 1.1f, 0.0f
+                                                                                                                                                
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Left Side
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40014 30002
+																							"c_left_side" 
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS
+																							CAMERA_MODE_TYPE_XYZ,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							80.0f 80.0f 80.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_left_side"
+																							"ALL_TRACKS"
+																							40014 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+                                                                                                                                                
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,                                                                                                                                     
+                                                                                                                                                
+																							-6.0f, 1.1f, 0.0f,
+																							-6.0f, 1.1f, 0.0f,
+																							-6.0f, 1.1f, 0.0f
+
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Perspective
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40015 30002
+																							"c_side_plan",
+																							0,
+																							"ALL_TRACKS",
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS
+																							CAMERA_MODE_TYPE_XYZ,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							65.0f 60.0f 70.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_side_plan"
+																							"ALL_TRACKS"
+																							40015 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+                                                                                                                                                
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							10.0f, 10.0f, 8.0f,
+																							10.0f, 10.0f, 8.0f,
+																							10.0f, 10.0f, 8.0f
+
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Reverse
+// menu_title
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+:CAMERA_SYSTEM_CAMERA 																40016 30002
+																							"c_reverse_debug"
+																							0,
+																							"ALL_TRACKS"
+																							CAMERA_TYPE_PRIMARY,
+																							-1
+																							CAMERA_TRACKING_TYPE_SUBJECT_FORCE_SINGLE,
+                                                                                                                                                
+:CAMERA_SYSTEM_CAMERA_SEQUENCE_TIME												1.0f
+
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_DOF											0
+:CAMERA_SYSTEM_CAMERA_APPLY_EFFECT_HEAT_HAZE									0
+
+:CAMERA_SYSTEM_CAMERA_OFFSET_FOCUS
+																							CAMERA_MODE_TYPE_XYZ
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+                                                                                                                                                
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																																														
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+																							CAMERA_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f,
+																							0.0f, 0.0f, 0.0f
+
+:CAMERA_SYSTEM_CAMERA_FOV															CAMERA_FOV_TRACKING_TYPE_NOTHING,
+																							CAMERA_DELTA_UPDATE_TYPE_NONE,
+																							65.0f 60.0f 70.0f
+
+:CAMERA_SYSTEM_CAMERA_CREATE
+
+:CAMERA_SYSTEM_MOUNTING																"m_reverse_debug"
+																							"ALL_TRACKS"
+																							40016 30002
+																							MOUNTING_TRACKING_TYPE_SUBJECT,
+
+:CAMERA_SYSTEM_MOUNTING_ENABLE_COLLISION_CHECKING							0
+                                                                                                                                                
+:CAMERA_SYSTEM_MOUNTING_OFFSET_POSITION                                 
+																							MOUNTING_MODE_TYPE_XYZ
+																							MOUNTING_DELTA_UPDATE_TYPE_NONE,
+																							                                                                                                                                                
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+																							MOUNTING_SPACE_TYPE_SUBJECT,
+                                                                                                                                                
+																							0.0f, 0.1f, 6.0f,
+																							0.0f, 0.1f, 6.0f,
+																							0.0f, 0.1f, 6.0f
+:CAMERA_SYSTEM_MOUNTING_CREATE
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////

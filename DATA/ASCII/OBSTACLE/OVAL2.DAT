@@ -1,0 +1,178 @@
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// data\ascii\obstacle\OVAL2.dat SCRIPT
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.955991
+    :OFFSET -7.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.919991
+    :OFFSET -6.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.853993
+    :OFFSET -1.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.447999
+    :OFFSET -5.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.421000
+    :OFFSET -6.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.401000
+    :OFFSET -6.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.381000
+    :OFFSET -6.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.097009
+    :OFFSET -3.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.076009
+    :OFFSET -2.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.058010
+    :OFFSET -1.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.886992
+    :OFFSET -2.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.039020
+    :OFFSET 0.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.118009
+    :OFFSET -4.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.166239
+    :OFFSET -1.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.204238
+    :OFFSET -1.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.243247
+    :OFFSET -1.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.283246
+    :OFFSET -1.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.335256
+    :OFFSET -5.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.361265
+    :OFFSET -6.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.523004
+    :OFFSET -4.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.545003
+    :OFFSET -4.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.568003
+    :OFFSET -4.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.590002
+    :OFFSET -4.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.613002
+    :OFFSET -4.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.669997
+    :OFFSET -3.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.693997
+    :OFFSET -3.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.716995
+    :OFFSET -3.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.739995
+    :OFFSET -3.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.763994
+    :OFFSET -3.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.789994
+    :OFFSET -3.000000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.818994
+    :OFFSET -1.500000
+
+:OBSTACLE
+    :TYPE ENTITY_SUB_TYPE_OBSTACLE_CLOCK
+    :INTERPOLANT 0.015010
+    :OFFSET 0.000000
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+:END_SUB_SCRIPT
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////

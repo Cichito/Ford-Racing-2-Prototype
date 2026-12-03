@@ -1,0 +1,239 @@
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+:START
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+        
+:TYPE CONCRETE
+//menu_title
+        :FRICTION 0.95
+        :DRAG 1.0
+        :BUMP_AMPLITUDE 0.0
+        :BUMP_FREQUENCY 0.0     
+        :IRREGULARITY_AMPLITUDE 0.0
+        :IRREGULARITY_FREQUENCY 5.0     
+        :SURFACE_AI_GRIP_MODIFIER 0.5
+        :SURFACE_SINK_FACTOR 0.0
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 1
+        :WETNESS 0.0 
+
+:TYPE DRYGRASS
+//menu_title
+        :FRICTION 0.75
+        :DRAG 2.0
+        :BUMP_AMPLITUDE 0.03
+        :BUMP_FREQUENCY 0.75    
+        :IRREGULARITY_AMPLITUDE 0.0
+        :IRREGULARITY_FREQUENCY 2.0     
+        :SURFACE_AI_GRIP_MODIFIER 0.5
+        :SURFACE_SINK_FACTOR 0.05
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 0
+        :WETNESS 0.0 
+
+:TYPE FOLIAGE
+//menu_title
+        :FRICTION 0.75
+        :DRAG 2.0
+        :BUMP_AMPLITUDE 0.03
+        :BUMP_FREQUENCY 0.5     
+        :IRREGULARITY_AMPLITUDE 0.0
+        :IRREGULARITY_FREQUENCY 3.0     
+        :SURFACE_AI_GRIP_MODIFIER 0.5
+        :SURFACE_SINK_FACTOR 0.02
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 0
+        :WETNESS 0.0 
+        
+:TYPE GRASS
+//menu_title
+        :FRICTION 0.7
+        :DRAG 2.0
+        :BUMP_AMPLITUDE 0.05
+        :BUMP_FREQUENCY 0.75    
+        :IRREGULARITY_AMPLITUDE 0.0
+        :IRREGULARITY_FREQUENCY 2.0     
+        :SURFACE_AI_GRIP_MODIFIER 0.5
+        :SURFACE_SINK_FACTOR 0.05
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 0
+        :WETNESS 0.0 
+
+:TYPE GRAVEL
+//menu_title
+        :FRICTION 0.82
+        :DRAG 5.0
+        :BUMP_AMPLITUDE 0.075
+        :BUMP_FREQUENCY 1.0     
+        :IRREGULARITY_AMPLITUDE 0.0
+        :IRREGULARITY_FREQUENCY 6.0     
+        :SURFACE_AI_GRIP_MODIFIER 1.0
+        :SURFACE_SINK_FACTOR 0.1
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 0
+        :WETNESS 0.0 
+
+:TYPE LAVAHOT
+//menu_title
+        :FRICTION 0.85
+        :DRAG 5.0
+        :BUMP_AMPLITUDE 0.026
+        :BUMP_FREQUENCY 1.0     
+        :IRREGULARITY_AMPLITUDE 0.0
+        :IRREGULARITY_FREQUENCY 6.0     
+        :SURFACE_AI_GRIP_MODIFIER 1.0
+        :SURFACE_SINK_FACTOR 0.1
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 0
+        :WETNESS 0.0 
+
+:TYPE LAVACOLD
+//menu_title
+        :FRICTION 0.90
+        :DRAG 5.0
+        :BUMP_AMPLITUDE 0.03
+        :BUMP_FREQUENCY 1.0     
+        :IRREGULARITY_AMPLITUDE 0.0
+        :IRREGULARITY_FREQUENCY 6.0     
+        :SURFACE_AI_GRIP_MODIFIER 1.0
+        :SURFACE_SINK_FACTOR 0.1
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 0
+        :WETNESS 0.0 
+
+:TYPE MUDSOFT
+//menu_title
+        :FRICTION 0.82
+        :DRAG 0.01
+        :BUMP_AMPLITUDE 0.05
+        :BUMP_FREQUENCY 1.0     
+        :IRREGULARITY_AMPLITUDE 0.0
+        :IRREGULARITY_FREQUENCY 6.0     
+        :SURFACE_AI_GRIP_MODIFIER 1.0
+        :SURFACE_SINK_FACTOR 0.1
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 0
+        :WETNESS 0.0 
+
+:TYPE MUDHARD
+//menu_title
+        :FRICTION 0.82
+        :DRAG 0.01
+        :BUMP_AMPLITUDE 0.05
+        :BUMP_FREQUENCY 1.0     
+        :IRREGULARITY_AMPLITUDE 0.0
+        :IRREGULARITY_FREQUENCY 6.0     
+        :SURFACE_AI_GRIP_MODIFIER 1.0
+        :SURFACE_SINK_FACTOR 0.02
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 0
+        :WETNESS 0.0 
+
+:TYPE MUDHARD_WET
+//menu_title
+        :FRICTION 0.70
+        :DRAG 3.0
+        :BUMP_AMPLITUDE 0.01
+        :BUMP_FREQUENCY 0.1     
+        :IRREGULARITY_AMPLITUDE 0.02
+        :IRREGULARITY_FREQUENCY 0.25     
+        :SURFACE_AI_GRIP_MODIFIER 1.0
+        :SURFACE_SINK_FACTOR 0.03
+        :SURFACE_SCALE_BUMPS 0
+        :VALID_RACING_SURFACE 0
+        :WETNESS 1.0 
+
+:TYPE PAVING
+//menu_title
+        :FRICTION 0.9
+        :DRAG 0.01
+        :BUMP_AMPLITUDE 0.010
+        :BUMP_FREQUENCY 0.25    
+        :IRREGULARITY_AMPLITUDE 0.01
+        :IRREGULARITY_FREQUENCY 1.0     
+        :SURFACE_AI_GRIP_MODIFIER 0.5
+        :SURFACE_SINK_FACTOR 0.0
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 1
+        :WETNESS 0.0 
+
+:TYPE SANDPACKED
+//menu_title
+        :FRICTION 0.85
+        :DRAG 0.001
+        :BUMP_AMPLITUDE 0.029
+        :BUMP_FREQUENCY 1.0     
+        :IRREGULARITY_AMPLITUDE 0.0
+        :IRREGULARITY_FREQUENCY 6.0     
+        :SURFACE_AI_GRIP_MODIFIER 1.0
+        :SURFACE_SINK_FACTOR 0.01
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 0
+        :WETNESS 0.0 
+
+:TYPE SANDLOOSE
+//menu_title
+        :FRICTION 0.80
+        :DRAG 1.0
+        :BUMP_AMPLITUDE 0.04
+        :BUMP_FREQUENCY 1.0     
+        :IRREGULARITY_AMPLITUDE 0.0
+        :IRREGULARITY_FREQUENCY 6.0     
+        :SURFACE_AI_GRIP_MODIFIER 0.5
+        :SURFACE_SINK_FACTOR 0.02
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 0
+        :WETNESS 0.0 
+
+:TYPE STONE
+//menu_title
+        :FRICTION 0.9
+        :DRAG 0.01
+        :BUMP_AMPLITUDE 0.01
+        :BUMP_FREQUENCY 0.1     
+        :IRREGULARITY_AMPLITUDE 0.0
+        :IRREGULARITY_FREQUENCY 0.0     
+        :SURFACE_AI_GRIP_MODIFIER 1.0
+        :SURFACE_SINK_FACTOR 0.0
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 1
+        :WETNESS 0.0 
+        
+:TYPE TARMAC
+//menu_title
+        :FRICTION 0.95
+        :DRAG 0.001
+        :BUMP_AMPLITUDE 0.0
+        :BUMP_FREQUENCY 0.0     
+        :IRREGULARITY_AMPLITUDE 0.0
+        :IRREGULARITY_FREQUENCY 5.0     
+        :SURFACE_AI_GRIP_MODIFIER 0.5
+        :SURFACE_SINK_FACTOR 0.0
+        :SURFACE_SCALE_BUMPS 1
+        :VALID_RACING_SURFACE 1
+        :WETNESS 0.0 
+        
+:TYPE WOOD
+//menu_title
+        :FRICTION 0.95
+        :DRAG 0.002
+        :BUMP_AMPLITUDE 0.035
+        :BUMP_FREQUENCY 0.75    
+        :IRREGULARITY_AMPLITUDE 0.04
+        :IRREGULARITY_FREQUENCY 1.0     
+        :SURFACE_AI_GRIP_MODIFIER 1.0
+        :SURFACE_SINK_FACTOR 0.0
+        :SURFACE_SCALE_BUMPS 0
+        :VALID_RACING_SURFACE 1
+        :WETNESS 0.0 
+        
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+:END
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
