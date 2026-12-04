@@ -33,6 +33,10 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Empire Interactive
 ```
 [!](https://github.com/Cichito/Ford-Racing-2-Prototype/tree/main#known-issues) Deleting or modifying this set of folders and restarting your computer without running the game again may allow you to launch the game even if the 60-day trial has expired resetting the trial version again, enabling you to continue playing for another 60 days.
 
+<p align="center">
+  <img src="demo.png" alt="Banner" width="100%">
+</p>
+
 ## Details and Differences
 The files were taken from a prototype version, and there are some differences from the final retail version of the game, such as:
 Unused FUKUOKA Track,
